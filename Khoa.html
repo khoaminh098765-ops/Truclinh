@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Quân Đội Nhân Dân Việt Nam</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial,sans-serif;
+}
+body{
+line-height:1.6;
+background:#f5f5f5;
+color:#222;
+}
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+header h1{
+font-size:60px;
+margin-bottom:20px;
+}
+header p{
+font-size:24px;
+}
+nav{
+background:#b30000;
+padding:15px;
+position:sticky;
+top:0;
+z-index:1000;
+text-align:center;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:0 20px;
+font-weight:bold;
+}
+section{
+padding:70px 10%;
+}
+h2{
+color:#b30000;
+margin-bottom:20px;
+font-size:35px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:30px;
+}
+.card{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 4px 12px rgba(0,0,0,.15);
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-8px);
+}
+.hero-img{
+width:100%;
+border-radius:18px;
+margin-top:25px;
+}
+.timeline{
+border-left:4px solid #b30000;
+padding-left:30px;
+}
+.timeline div{
+margin-bottom:30px;
+}
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+button{
+background:#b30000;
+color:white;
+padding:14px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+margin-top:25px;
+cursor:pointer;
+}
+button:hover{
+background:#8a0000;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<h1>QUÂN ĐỘI NHÂN DÂN VIỆT NAM</h1>
+<p>Trung với nước - Hiếu với dân</p>
+<button onclick="document.getElementById('gioithieu').scrollIntoView()">
+Khám Phá
+</button>
+</div>
+</header>
+
+<nav>
+<a href="#gioithieu">Giới thiệu</a>
+<a href="#lichsu">Lịch sử</a>
+<a href="#luc-luong">Lực lượng</a>
+<a href="#truyenthong">Truyền thống</a>
+</nav>
+
+<section id="gioithieu">
+<h2>Giới Thiệu</h2>
+<p>
+Quân đội Nhân dân Việt Nam thành lập ngày 22/12/1944, là lực lượng vũ trang nhân dân 
+trung thành với Tổ quốc, bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ Việt Nam.
+</p>
+
+<img class="hero-img"
+src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section id="lichsu">
+<h2>Lịch Sử Hình Thành</h2>
+
+<div class="timeline">
+<div>
+<h3>1944</h3>
+<p>Thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.</p>
+</div>
+
+<div>
+<h3>1945 - 1975</h3>
+<p>Kháng chiến chống Pháp và chống Mỹ bảo vệ Tổ quốc.</p>
+</div>
+
+<div>
+<h3>1975 đến nay</h3>
+<p>Xây dựng quân đội chính quy, tinh nhuệ, hiện đại.</p>
+</div>
+</div>
+
+</section>
+
+<section id="luc-luong">
+<h2>Các Lực Lượng</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Lục Quân</h3>
+<p>Lực lượng nòng cốt chiến đấu trên bộ.</p>
+</div>
+
+<div class="card">
+<h3>Hải Quân</h3>
+<p>Bảo vệ chủ quyền biển đảo thiêng liêng.</p>
+</div>
+
+<div class="card">
+<h3>Phòng Không - Không Quân</h3>
+<p>Bảo vệ vùng trời Tổ quốc.</p>
+</div>
+
+<div class="card">
+<h3>Bộ đội Biên Phòng</h3>
+<p>Giữ vững biên giới quốc gia.</p>
+</div>
+
+</div>
+</section>
+
+<section id="truyenthong">
+<h2>Truyền Thống Vẻ Vang</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Anh hùng</h3>
+<p>Chiến đấu dũng cảm vì độc lập dân tộc.</p>
+</div>
+
+<div class="card">
+<h3>Kỷ luật</h3>
+<p>Chính quy, nghiêm minh, đoàn kết.</p>
+</div>
+
+<div class="card">
+<h3>Vì nhân dân phục vụ</h3>
+<p>Giúp dân trong thiên tai, cứu hộ cứu nạn.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<h3>Website Quân Đội Nhân Dân Việt Nam</h3>
+<p>Tự hào truyền thống - Vững bước tương lai</p>
+</footer>
+
+</body>
+</html>
